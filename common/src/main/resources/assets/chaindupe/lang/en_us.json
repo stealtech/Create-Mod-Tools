@@ -1,0 +1,12 @@
+{
+  "key.categories.chaindupe": "Chain Dupe",
+  "key.chaindupe.place": "Place package",
+  "key.chaindupe.take": "Take package",
+
+  "message.chaindupe.placed": "Sent %s × %s to the conveyor",
+  "message.chaindupe.taken": "Pulled the package off the conveyor",
+  "message.chaindupe.not_looking": "Look at a chain conveyor first",
+  "message.chaindupe.not_conveyor": "That's not a chain conveyor",
+  "message.chaindupe.empty_hand": "You need something in your hand",
+  "message.chaindupe.failed": "Couldn't send the packet, check the log"
+}

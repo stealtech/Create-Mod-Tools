@@ -1,0 +1,16 @@
+plugins {
+    id 'net.neoforged.moddev.legacyforge' version "${moddev_version}"
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+legacyForge {
+    version = forge_version
+    mods {
+        chaindupe { sourceSet sourceSets.main }
+    }
+}
+
+dependencies {
+    modCompileOnly "com.simibubi.create:create-1.20.1:${forge_create_version}:all"
+}

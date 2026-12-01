@@ -1,0 +1,27 @@
+subprojects {
+    apply plugin: 'java'
+
+    group = mod_group
+    version = mod_version
+    base.archivesName = "chaindupe-${project.name}"
+
+    repositories {
+        maven { url = 'https://maven.createmod.net' }
+    }
+
+    sourceSets.main {
+        java.srcDir rootProject.file('common/src/main/java')
+        resources.srcDir rootProject.file('common/src/main/resources')
+    }
+
+    tasks.withType(JavaCompile).configureEach {
+        options.encoding = 'UTF-8'
+    }
+
+    tasks.named('processResources', ProcessResources) {
+        inputs.property 'version', project.version
+        filesMatching(['META-INF/mods.toml', 'META-INF/neoforge.mods.toml']) {
+            expand version: project.version
+        }
+    }
+}
