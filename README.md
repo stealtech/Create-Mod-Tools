@@ -63,9 +63,6 @@ neoforge-1.21.1/   NeoForge entry point, events and metadata
 
 Versions live in `gradle.properties`, so bumping Create or the loader only means editing that one file.
 
-## Status
-
-Both targets compile. I haven't run it in a live game yet, so the in-game behaviour is untested.
 
 ## Credits
 
